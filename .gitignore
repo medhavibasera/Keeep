@@ -65,3 +65,4 @@ supabase/.temp/
 
 # OS
 Thumbs.db
+.vercel
